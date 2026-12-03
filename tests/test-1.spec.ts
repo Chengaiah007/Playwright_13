@@ -16,4 +16,4 @@ test('test', async ({ page }) => {
       - button "I'm Feeling Lucky"
     `);
 });
-await page.goto('https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dgoogle%26oq%3Dgoogle%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDU2MzFqMGoyqAIAsAIB%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DfAZlavCRHOGR4-EPiMrKiQ4&q=EgSdMpfOGPyMlNMGIjCXCNzGYzNfGD9rfjaPRjqdnVRuHgtu9vY38oE0inNqMrIdSP3WYoPdkbP9z460OJoyAVJaAUM');
+//await page.goto('https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dgoogle%26oq%3Dgoogle%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDU2MzFqMGoyqAIAsAIB%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DfAZlavCRHOGR4-EPiMrKiQ4&q=EgSdMpfOGPyMlNMGIjCXCNzGYzNfGD9rfjaPRjqdnVRuHgtu9vY38oE0inNqMrIdSP3WYoPdkbP9z460OJoyAVJaAUM');
